@@ -1,0 +1,24 @@
+{
+  "name": "trontech-approve-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tronweb": "^3.0.0",
+    "@tronweb3/walletconnect-tron": "^1.0.0",
+    "qs": "^6.11.0",
+    "react-modal": "^3.16.1",
+    "react-qr-code": "^2.0.9"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
+
